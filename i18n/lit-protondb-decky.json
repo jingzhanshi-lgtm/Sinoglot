@@ -1,0 +1,23 @@
+{
+  "Badge Position": "徽章位置",
+  "Badge Size": "徽章尺寸",
+  "Bottom Center": "底部居中",
+  "Bottom Left": "左下角",
+  "Bottom Middle": "底部居中",
+  "Bottom Right": "右下角",
+  "Copied!": "已复制！",
+  "Enable Badge on Library": "在游戏库启用徽章",
+  "Hide the submit button that allows contributing reports to ProtonDB": "隐藏向ProtonDB提交报告的按钮",
+  "Library": "游戏库",
+  "Links": "链接",
+  "Loading...": "加载中...",
+  "Not installed": "未安装",
+  "Position the badge overlay on store pages": "徽章在商店页面上的覆盖位置",
+  "Rounded Corners": "圆角",
+  "Show ProtonDB badge as overlay on store pages": "在商店页面上以覆盖层形式显示ProtonDB徽章",
+  "Show ProtonDB badge on game pages in your library": "在游戏库的游戏页面上显示ProtonDB徽章",
+  "Store": "商店",
+  "Store Badge Position": "商店徽章位置",
+  "Top Left": "左上角",
+  "Top Right": "右上角"
+}

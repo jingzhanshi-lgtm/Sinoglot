@@ -1,0 +1,14 @@
+{
+  "Fan RPM": "风扇转速",
+  "Temperature": "温度",
+  "Loading...": "加载中...",
+  "If you can read this, something probably went wrong :(": "如果你看到了这句话，可能是哪里已经出现了问题 :(",
+  "Current Fan Speed": "当前风扇速度",
+  " RPM": " 转/分",
+  "Current Temperature": "当前温度",
+  "Custom Fan Curve": "自定义风扇曲线",
+  "Overrides SteamOS fan curve": "覆盖 SteamOS 风扇曲线",
+  "Fan": "风扇",
+  "Linear Interpolation": "线性插值",
+  "Pretends a straight line connects points": "使两点之间以直线连接"
+}

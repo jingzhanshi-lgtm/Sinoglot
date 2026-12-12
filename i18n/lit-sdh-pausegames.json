@@ -1,0 +1,19 @@
+{
+  "Pause before Suspend": "挂起前暂停",
+  "Pause all apps before suspend and resume those not explicitely paused.": "在系统挂起前暂停所有应用，并恢复那些未明确暂停的应用。",
+  "Pause on focus loss": "失去焦点时暂停",
+  "Pauses apps not in focus when switching between them.": "在应用之间切换时暂停非焦点应用。",
+  " ↳ Also on overlay": " ↳ 覆盖层也适用",
+  "Pause apps when interacting with Steam Overlay.": "与Steam覆盖层交互时暂停应用。",
+  "- Pause before Suspend": "- 挂起前暂停",
+  "Pauses all apps before system suspend.": "在系统挂起前暂停所有应用。",
+  "May fix audio issues.": "可能修复音频问题。",
+  "- Pause on focus loss": "- 失去焦点时暂停",
+  "Automatically pauses apps not in focus while switching between them. Manually setting the state of an app in this mode will sticky them": "在应用之间切换时自动暂停非焦点应用。在此模式下手动设置应用状态将使其保持粘性",
+  " until they are manually changed back.": " 直到手动更改回来。",
+  "- Also on overlay": "- 覆盖层也适用",
+  "Additionally pauses apps while interacting with the Steam Overlay.": "与Steam覆盖层交互时额外暂停应用。",
+  "Applications will appear here.": "应用将在此处显示。",
+  "To manually pause/resume the apps, press the apps icon.": "要手动暂停/恢复应用，请按应用图标。",
+  "Pause Games": "暂停游戏"
+}

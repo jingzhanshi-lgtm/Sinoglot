@@ -1,0 +1,12 @@
+# 构建产物与运行时数据
+node_modules/
+__pycache__/
+*.pyc
+
+# 插件运行时会往这里写草稿与备份，不进仓库
+i18n/user/*.draft.json
+i18n/**/*.bak*
+*.bak
+
+# 本地调试残留
+.DS_Store

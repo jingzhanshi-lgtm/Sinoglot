@@ -1,0 +1,16 @@
+{
+  "settings": "设置",
+  "Enabled": "启用",
+  "Notification": "弹窗通知",
+  "Default privacy state": "默认隐私状态",
+  "Private": "私密",
+  "Friends Only": "仅好友可见",
+  "Public": "公开",
+  "Unlisted": "非公开",
+  "counter": "统计",
+  "Upload count": "上传次数",
+  "Invalid": "无效",
+  "Screenshot uploaded": "截图上传",
+  "Privacy State: ": "隐私状态：",
+  "Error": "错误"
+}

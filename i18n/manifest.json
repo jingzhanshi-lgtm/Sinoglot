@@ -1,0 +1,124 @@
+{
+  "version": 2,
+  "note": "词库清单：新增插件汉化只需在这里加一条（plugin=插件目录名，file=i18n 下的词库文件），不用改 main.py；没有内置词库时也可以只放 i18n/user/<插件目录名>.json 草稿。",
+  "modes": {
+    "literal": "按英文原文替换 bundle 里的 UI 字面量（file 为 英文->中文 的映射）",
+    "simple": "整体替换插件自带的 var <var> = {...} 变量（file 为 key->中文 的映射）",
+    "lsfg": "LSFG-VK 专用：注入语言块 + 映射 + i18n/zh.json，再按 lit 词库补译硬编码文案"
+  },
+  "entries": [
+    {
+      "plugin": "hltb-for-deck",
+      "label": "HLTB for Deck",
+      "mode": "simple",
+      "file": "hltb-zhCn.json",
+      "var": "zhCn"
+    },
+    {
+      "plugin": "protondb-decky",
+      "label": "ProtonDB Decky",
+      "mode": "literal",
+      "file": "lit-protondb-decky.json"
+    },
+    {
+      "plugin": "Decky LSFG-VK",
+      "label": "Decky LSFG-VK",
+      "mode": "lsfg",
+      "file": "lsfg-zh.json",
+      "lit": "lit-decky-lsfg-vk.json",
+      "shield": [
+        "var template = \\{.*?\\n\\};",
+        "var ja = \\{.*?\\n\\};",
+        "var ko = \\{.*?\\n\\};",
+        "var zh = \\{.*?\\n\\};",
+        "[^\\n]*setTab\\([^\\n]*",
+        "[^\\n]*id: \"Settings\"[^\\n]*",
+        "[^\\n]*availableTabIds[^\\n]*"
+      ]
+    },
+    {
+      "plugin": "DeckScreenshotManager",
+      "label": "DeckScreenshotManager",
+      "mode": "literal",
+      "file": "lit-deckscreenshotmanager.json"
+    },
+    {
+      "plugin": "Decky-Framegen",
+      "label": "Decky-Framegen",
+      "mode": "literal",
+      "file": "lit-decky-framegen.json"
+    },
+    {
+      "plugin": "decky-storage-cleaner",
+      "label": "decky-storage-cleaner",
+      "mode": "literal",
+      "file": "lit-decky-storage-cleaner.json"
+    },
+    {
+      "plugin": "Fantastic",
+      "label": "Fantastic",
+      "mode": "literal",
+      "file": "lit-fantastic.json"
+    },
+    {
+      "plugin": "Junk-Store",
+      "label": "Junk-Store",
+      "mode": "literal",
+      "file": "lit-junk-store.json"
+    },
+    {
+      "plugin": "playcount-decky",
+      "label": "playcount-decky",
+      "mode": "literal",
+      "file": "lit-playcount-decky.json"
+    },
+    {
+      "plugin": "SDH-AnimationChanger",
+      "label": "SDH-AnimationChanger",
+      "mode": "literal",
+      "file": "lit-sdh-animationchanger.json"
+    },
+    {
+      "plugin": "SDH-AudioLoader",
+      "label": "SDH-AudioLoader",
+      "mode": "literal",
+      "file": "lit-sdh-audioloader.json"
+    },
+    {
+      "plugin": "SDH-CssLoader",
+      "label": "SDH-CssLoader",
+      "mode": "literal",
+      "file": "lit-sdh-cssloader.json"
+    },
+    {
+      "plugin": "SDH-PauseGames",
+      "label": "SDH-PauseGames",
+      "mode": "literal",
+      "file": "lit-sdh-pausegames.json"
+    },
+    {
+      "plugin": "steam-deck-battery-tracker",
+      "label": "steam-deck-battery-tracker",
+      "mode": "literal",
+      "file": "lit-steam-deck-battery-tracker.json"
+    },
+    {
+      "plugin": "vibrantDeck",
+      "label": "VibrantDeck",
+      "mode": "literal",
+      "file": "lit-vibrantDeck.json"
+    },
+    {
+      "plugin": "NonSteamLaunchers",
+      "label": "NonSteamLaunchers",
+      "mode": "literal",
+      "file": "lit-nonsteamlaunchers.json",
+      "keep": [
+        "handleInstallClick\\(\\s*$"
+      ],
+      "shield": [
+        "TERMINATION_EXCLUDED_GAMES\\s*=\\s*\\[.*?\\];"
+      ]
+    }
+  ]
+}

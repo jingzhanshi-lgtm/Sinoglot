@@ -1,0 +1,16 @@
+{
+  "General": "常规",
+  "Profile": "配置",
+  "Vibrancy": "鲜艳度",
+  "Enable color settings": "启用颜色设置",
+  "Control the vibrancy of the display": "控制屏幕的鲜艳程度",
+  "Use per-game profile": "使用每游戏单独配置",
+  "Currently using ": "当前使用 ",
+  "Applying vibrancy ": "正在应用鲜艳度 ",
+  "Resetting color values to defaults": "正在将颜色值重置为默认值",
+  "Listening for actively running apps": "正在监听运行中的游戏",
+  "per-app": "每游戏单独",
+  "global": "全局",
+  " profile": "配置",
+  "Stopped listening for actively running apps": "已停止监听运行中的游戏"
+}

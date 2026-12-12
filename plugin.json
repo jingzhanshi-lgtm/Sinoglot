@@ -1,0 +1,17 @@
+{
+  "name": "Sinoglot",
+  "author": "DeckMeido",
+  "api_version": 1,
+  "flags": [
+    "root"
+  ],
+  "publish": {
+    "tags": [
+      "localization",
+      "translation",
+      "utility"
+    ],
+    "description": "Simplified Chinese localization for installed Decky plugins. Lists every loaded plugin with its localization state and injects zh-CN strings on demand; newly installed plugins show up automatically. / 给已安装的 Decky 插件注入简体中文词条，面板列出全部插件及「已汉化 / 未汉化」状态，新装插件自动出现在列表里。",
+    "image": "https://raw.githubusercontent.com/jingzhanshi-lgtm/Sinoglot/main/assets/publish_image.png"
+  }
+}

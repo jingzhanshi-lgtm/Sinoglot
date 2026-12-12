@@ -1,0 +1,31 @@
+{
+  "name": "sinoglot",
+  "version": "1.0.0",
+  "description": "Simplified Chinese localization injector for installed Decky plugins",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "keywords": [
+    "decky",
+    "plugin",
+    "steam-deck",
+    "steam-deck-plugin",
+    "localization",
+    "translation",
+    "chinese",
+    "i18n"
+  ],
+  "author": "DeckMeido",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "i18n",
+    "assets",
+    "main.py",
+    "plugin.json"
+  ]
+}
